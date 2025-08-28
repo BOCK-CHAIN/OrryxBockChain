@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  node1:
+    build: ..
+    container_name: node1
+    volumes:
+      - ../configs:/app/configs
+    networks:
+      - Orryx-net
+    ports:
+      - "8545:8545"
+      - "30301:30301"
+
+
+networks:
+  Orryx-net:
+    driver: bridge

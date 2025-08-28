@@ -1,0 +1,82 @@
+=============== Aug 18, 2025 (IST) ===============
+22:36:06.916545 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+22:36:06.926110 db@open opening
+22:36:06.927136 version@stat F·[] S·0B[] Sc·[]
+22:36:06.928782 db@janitor F·2 G·0
+22:36:06.928862 db@open done T·2.7511ms
+=============== Aug 24, 2025 (IST) ===============
+15:11:01.166050 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+15:11:01.167206 version@stat F·[] S·0B[] Sc·[]
+15:11:01.167206 db@open opening
+15:11:01.167730 journal@recovery F·1
+15:11:01.168433 journal@recovery recovering @1
+15:11:01.170218 version@stat F·[] S·0B[] Sc·[]
+15:11:01.183071 db@janitor F·2 G·0
+15:11:01.183071 db@open done T·15.8651ms
+=============== Aug 24, 2025 (IST) ===============
+15:12:49.127767 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+15:12:49.128314 version@stat F·[] S·0B[] Sc·[]
+15:12:49.128314 db@open opening
+15:12:49.128314 journal@recovery F·1
+15:12:49.128853 journal@recovery recovering @2
+15:12:49.129392 version@stat F·[] S·0B[] Sc·[]
+15:12:49.144787 db@janitor F·2 G·0
+15:12:49.144787 db@open done T·16.4732ms
+15:13:54.859408 db@close closing
+15:13:54.859963 db@close done T·555.1µs
+=============== Aug 24, 2025 (IST) ===============
+15:20:01.240029 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+15:20:01.241120 version@stat F·[] S·0B[] Sc·[]
+15:20:01.241120 db@open opening
+15:20:01.241120 journal@recovery F·1
+15:20:01.242252 journal@recovery recovering @4
+15:20:01.245001 memdb@flush created L0@6 N·99 S·5KiB "blo..\x00\x00\x01,v1":"cha..ght,v2"
+15:20:01.245553 version@stat F·[1] S·5KiB[5KiB] Sc·[0.25]
+15:20:01.255167 db@janitor F·3 G·0
+15:20:01.255167 db@open done T·14.0475ms
+15:25:45.325708 db@close closing
+15:25:45.333660 db@close done T·7.9516ms
+=============== Aug 24, 2025 (IST) ===============
+15:28:54.917009 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+15:28:54.918535 version@stat F·[1] S·5KiB[5KiB] Sc·[0.25]
+15:28:54.918535 db@open opening
+15:28:54.918535 journal@recovery F·1
+15:28:54.919566 journal@recovery recovering @7
+15:28:54.922676 memdb@flush created L0@9 N·516 S·26KiB "blo..\x00\x00\x01,v101":"cha..ght,v102"
+15:28:54.923676 version@stat F·[2] S·31KiB[31KiB] Sc·[0.50]
+15:28:54.936676 db@janitor F·4 G·0
+15:28:54.936676 db@open done T·18.1419ms
+15:33:04.001240 db@close closing
+15:33:04.001304 db@close done T·63.6µs
+=============== Aug 24, 2025 (IST) ===============
+15:35:40.357654 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+15:35:40.358757 version@stat F·[2] S·31KiB[31KiB] Sc·[0.50]
+15:35:40.358757 db@open opening
+15:35:40.359285 journal@recovery F·1
+15:35:40.360452 journal@recovery recovering @10
+15:35:40.363699 memdb@flush created L0@12 N·375 S·18KiB "blo..\x00\x00\x01,v618":"cha..ght,v619"
+15:35:40.363699 version@stat F·[3] S·50KiB[50KiB] Sc·[0.75]
+15:35:40.388719 db@janitor F·5 G·0
+15:35:40.389251 db@open done T·30.4944ms
+15:38:05.105409 db@close closing
+15:38:05.107574 db@close done T·1.6474ms
+=============== Aug 24, 2025 (IST) ===============
+16:01:14.826331 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+16:01:14.826895 version@stat F·[3] S·50KiB[50KiB] Sc·[0.75]
+16:01:14.826895 db@open opening
+16:01:14.826895 journal@recovery F·1
+16:01:14.827464 journal@recovery recovering @13
+16:01:14.829798 memdb@flush created L0@15 N·219 S·11KiB "blo..\x00\x00\x01,v994":"cha..ght,v995"
+16:01:14.830319 version@stat F·[4] S·61KiB[61KiB] Sc·[1.00]
+16:01:14.839806 db@janitor F·6 G·0
+16:01:14.839806 db@open done T·12.9112ms
+16:01:14.840349 table@compaction L0·4 -> L1·0 S·61KiB Q·1213
+16:01:14.845528 table@build created L1@18 N·174 S·17KiB "blo..\x00\x00\x01,v994":"cha..ght,v1211"
+16:01:14.845528 version@stat F·[0 1] S·17KiB[0B 17KiB] Sc·[0.00 0.00]
+16:01:14.847140 table@compaction committed F-3 S-43KiB Ke·0 D·1035 T·6.2588ms
+16:01:14.847140 table@remove removed @15
+16:01:14.848202 table@remove removed @12
+16:01:14.848202 table@remove removed @9
+16:01:14.848745 table@remove removed @6
+16:02:21.724159 db@close closing
+16:02:21.724159 db@close done T·0s

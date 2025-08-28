@@ -1,0 +1,21 @@
+node:
+  id: "validator-1"
+  datadir: "./data"
+
+
+network:
+  id: "Orryx-testnet"
+  seeds:
+    - "127.0.0.1:30301"
+    - "127.0.0.1:30302"
+
+p2p:
+  listen: "0.0.0.0:30301"
+
+rpc:
+  listen: "0.0.0.0"
+  port: 8545
+
+consensus:
+  type: "PoS-poh"
+  block_time: 2s
