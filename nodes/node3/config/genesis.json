@@ -1,0 +1,62 @@
+{
+  "genesis_time": "2025-09-04T15:00:00.000000Z",
+  "chain_id": "bock-devnet",
+  "initial_height": "1",
+  "consensus_params": {
+    "block": {
+      "max_bytes": "22020096",
+      "max_gas": "-1",
+      "time_iota_ms": "1000"
+    },
+    "evidence": {
+      "max_age_num_blocks": "100000",
+      "max_age_duration": "172800000000000",
+      "max_bytes": "1048576"
+    },
+    "validator": {
+      "pub_key_types": [
+        "ed25519"
+      ]
+    },
+    "version": {}
+  },
+  "validators": [
+    {
+      "address": "D4D2685A19BECF8A8C8F8E7D5C5D5C5D5C5D5C5D5",
+      "pub_key": {
+        "type": "tendermint/PubKeyEd25519",
+        "value": "4E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E"
+      },
+      "power": "1000",
+      "name": "node0"
+    },
+    {
+      "address": "D4D2685A19BECF8A8C8F8E7D5C5D5C5D5C5D5C5D6",
+      "pub_key": {
+        "type": "tendermint/PubKeyEd25519",
+        "value": "5E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E"
+      },
+      "power": "1000",
+      "name": "node1"
+    },
+    {
+      "address": "D4D2685A19BECF8A8C8F8E7D5C5D5C5D5C5D5C5D7",
+      "pub_key": {
+        "type": "tendermint/PubKeyEd25519",
+        "value": "6E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E"
+      },
+      "power": "1000",
+      "name": "node2"
+    },
+    {
+      "address": "D4D2685A19BECF8A8C8F8E7D5C5D5C5D5C5D5C5D8",
+      "pub_key": {
+        "type": "tendermint/PubKeyEd25519",
+        "value": "7E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E8E0E"
+      },
+      "power": "1000",
+      "name": "node3"
+    }
+  ],
+  "app_hash": ""
+}

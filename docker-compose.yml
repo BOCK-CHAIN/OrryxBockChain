@@ -1,0 +1,38 @@
+services:
+  node0:
+    image: cometbft/cometbft:v0.38.10
+    container_name: bock-node0
+    ports:
+      - "26657:26657"
+      - "26656:26656"
+      - "26660:26660"
+    volumes:
+      - ./nodes/node0/config:/cometbft/config
+      - ./nodes/node0/data:/cometbft/data
+    command: node --proxy_app=tcp://bock-app:26658
+    networks:
+      - bock-net
+    platform: linux/amd64
+    depends_on:
+      - bock-app
+
+  bock-app:
+    build:
+      context: .
+      dockerfile: Dockerfile.app
+    container_name: bock-app
+    ports:
+      - "26658:26658"  # Fixed port for ABCI
+      - "8080:8080"    # Fixed port for HTTP
+    networks:
+      - bock-net
+    volumes:
+      - ./app:/app
+    environment:
+      - BOCK_LOG_LEVEL=info
+      - BOCK_DATA_DIR=/app/data
+    command: ["./bock-app", "--abci.port=26658", "--http.port=8080"]
+
+networks:
+  bock-net:
+    driver: bridge
